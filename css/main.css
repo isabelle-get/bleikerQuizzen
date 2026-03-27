@@ -113,9 +113,11 @@ h1{
 
 /* not bottom */
 .notBottom div{
-height: 300px;
-background-color: aliceblue;
+height: 180px;
+background-color: #fff7e6;
 }
+
+
 
 
 
@@ -130,13 +132,16 @@ background-color: aliceblue;
 
 .text h2 {
     align-self: center;
+
 }
 
 h2 {
+    color: #c79345;
     font-family: Kraash;
 }
 
 p {
+    color: #c79345;
     height: 100%;
     font-family: MV-Boli;
     width: 1000px;
