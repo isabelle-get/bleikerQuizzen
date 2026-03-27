@@ -1,0 +1,48 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="../css/quiz.css">
+    <script src="../js/oppgaver.js" defer></script>
+
+</head>
+<body>
+     <nav>
+      <div class="logo"><a href="../index.html"><img src="../img/vanligLogo.png" alt="" /></a></div>
+      <div id="trofeI"><img src="../img/trofeSO1.png" alt="" /></div>
+      <div class="textNav">
+        <ul>
+          <li><a href="../html/grafisk.html">grafisk</a></li>
+          <li><a href="../html/quiz.html">quiz</a></li>
+          <li><a href="../html/video.html">video</a></li>
+          <li><a href="../html/SoMe.html">SoMe</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="nameTag" id="nameTag">
+        <h1>Name</h1>
+        <div>
+            <input type="text" name="navn" id="navn" placeholder="Navn" requiFF8B5A>
+            <button onclick="startQuiz()" id="startN">Start</button>
+        </div>
+    </div>
+    
+    <div id="quizContainer">
+        <div id="top"></div>
+        <h2 id="linje"></h2>
+        <h3 id="question"></h3>
+        <div id="video"></div>
+        <div id="buttons">
+        </div>
+        <div id="feedback"></div>
+        <div id="next"></div>
+
+        <ul id="leaderboard">
+
+        </ul>
+
+    </div>
+</body>
+</html>

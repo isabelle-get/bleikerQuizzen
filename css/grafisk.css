@@ -1,0 +1,157 @@
+body{
+    margin: 0;
+    overflow: none;
+}
+
+
+/* nav */
+.logo img {
+    width: 200px;
+    padding: 0 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+
+
+#trofeI img {
+    width: 60px;
+    margin-top: 5px;
+    position: absolute;
+    align-self: center;
+    margin-left: 100px;
+}
+
+
+
+nav {
+    background-color: #ffd782;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+nav li {
+    display: inline;
+    margin-right: 80px;
+}
+
+
+nav ul li {
+    list-style-type: none;
+    
+   
+}
+
+.textNav {
+    width: 500px;
+    background-color: #ffd782;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li a {
+    text-decoration: none;
+    font-family: MV-Boli;
+    font-size: 20px;
+    color: #c79345;
+}
+
+/* middle */
+
+h1{
+    font-size: 70px;
+    font-family: Kraash;
+    align-self: center;
+    justify-self: center;
+}
+
+
+
+.first {
+    display: flex;
+    flex-direction: row;
+   
+}
+
+.text {
+    padding-left: 20px;
+    padding-top: 10px;
+    
+
+}
+
+h2 {
+    font-family: Kraash;
+    font-size: 50px;
+}
+
+p {
+    width: 50%;
+    height: 100%;
+    font-family: MV-Boli;
+    font-size: 20px;
+}
+
+hr{
+    width: 1000px;
+}
+
+.other{
+    width: 50%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-right: 20px;
+}
+
+.other img {
+    padding: 10px;
+}
+
+.other h3{
+font-size: 30px;
+}
+
+#kraa {
+    font-family: Kraash;
+}
+
+#MV {
+    font-family: MV-Boli;
+}
+
+@font-face {
+    src: url(../font/font/mvboli.ttf);
+    font-family: MV-Boli;
+}
+
+@font-face {
+    src: url(../font/font/kraash/Kraash.ttf);
+    font-family: Kraash;
+}
+
+footer {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: bisque;
+}
+
+footer div {
+    margin: 20px;
+}
+
+footer img {
+    width: 200px;
+}

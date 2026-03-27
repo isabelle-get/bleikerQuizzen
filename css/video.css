@@ -1,0 +1,139 @@
+body{
+    margin: 0;
+    overflow: none;
+}
+
+
+/* nav */
+.logo img {
+    width: 200px;
+    padding: 0 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+
+
+#trofeI img {
+    width: 60px;
+    margin-top: 5px;
+    position: absolute;
+    align-self: center;
+    margin-left: 100px;
+}
+
+
+
+nav {
+    background-color: #ffd782;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+nav li {
+    display: inline;
+    margin-right: 80px;
+}
+
+
+nav ul li {
+    list-style-type: none;
+    
+   
+}
+
+.textNav {
+    width: 500px;
+    background-color: #ffd782;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li a {
+    text-decoration: none;
+    font-family: MV-Boli;
+    font-size: 20px;
+    color: #c79345;
+    font-family: MV-Boli;
+}
+
+/* middle */
+
+h1{
+    font-size: 70px;
+    font-family: Kraash;
+    align-self: center;
+    justify-self: center;
+}
+
+#first {
+    width: 700px;
+    justify-self: center;
+}
+
+#first video{
+    width: 700px;
+    margin: 30px;
+    align-self: center;
+}
+
+h2 {
+    font-size: 40px;
+    font-family: Kraash;
+    align-self: center;
+    justify-self: center;
+}
+
+hr {
+    width: 1000px;
+}
+
+.videoDiv{
+   padding-left: 130px;
+   padding-top: 30px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.videoDiv video{
+    width: 450px;
+    margin: 30px;
+    
+}
+
+@font-face {
+    src: url(../font/font/mvboli.ttf);
+    font-family: MV-Boli;
+}
+
+@font-face {
+    src: url(../font/font/kraash/Kraash.ttf);
+    font-family: Kraash;
+}
+
+footer {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: bisque;
+}
+
+footer div {
+    margin: 20px;
+}
+
+footer img {
+    width: 200px;
+}
